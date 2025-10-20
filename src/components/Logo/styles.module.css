@@ -1,0 +1,10 @@
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logoImage {
+  height: 2rem;
+  width: auto;
+  object-fit: contain;
+}

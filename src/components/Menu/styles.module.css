@@ -1,0 +1,18 @@
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.menuLink {
+  font-family: 'Rawline-SemiBold', Helvetica, sans-serif;
+  font-weight: 600;
+  color: #0066cc;
+  font-size: 11.7px;
+  text-decoration: none;
+  transition: text-decoration 0.2s ease;
+}
+
+.menuLink:hover {
+  text-decoration: underline;
+}

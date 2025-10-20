@@ -1,0 +1,32 @@
+.footer {
+  background-color: #003366;
+  padding: 1rem 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+.text {
+  font-family: 'Rawline-Regular', Helvetica, sans-serif;
+  font-weight: normal;
+  color: #ffffff;
+  font-size: 11.7px;
+  text-align: center;
+  line-height: 11.7px;
+  margin: 0;
+}
+
+.regularText {
+  font-family: 'Rawline-Regular', Helvetica, sans-serif;
+  font-weight: normal;
+  color: #ffffff;
+  font-size: 11.7px;
+}
+
+.boldText {
+  font-family: 'Rawline-ExtraBold', Helvetica, sans-serif;
+  font-weight: 800;
+}
